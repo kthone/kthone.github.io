@@ -23,4 +23,12 @@ GitHub Pages: deploy from the `main` branch, `/` (root). `.nojekyll` bypasses Je
 - https://sites.google.com/view/taehoonkim0723 (biography, publications, images, education, service, social links)
 - Linked arXiv records (paper titles)
 
-Layout inspiration: https://junoh-kang.github.io/ and https://mjmjeong.github.io/. Implementation is original; no template or code copied. No private research results are included. Contact uses the address in the original site's Contact section. No CV link is shown because no verified CV was supplied.
+Layout inspiration: https://junoh-kang.github.io/ and https://mjmjeong.github.io/. Implementation is original; no template or code copied. Contact uses the author's university email. The CV and TS-CFG preprint were updated and published at the author's request on 11 December 2026.
+
+## Public documents
+
+- `assets/Taehoon_Kim_CV.pdf`: current CV.
+- `assets/papers/ts-cfg.pdf`: clean author version of the TS-CFG preprint; no review underlines.
+- `assets/ts-cfg.png`: thumbnail from the paper's method figure.
+
+Keep these paths stable when replacing the PDFs so links in shared CVs and messages continue to work.

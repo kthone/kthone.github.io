@@ -97,6 +97,7 @@ section:not(.intro){padding-top:27px}
 @media(max-width:440px){.wordmark{font-size:17px}
 .topbar nav{gap:12px;font-size:11px}
 .topbar nav a:first-child{display:none}
+.topbar nav a[href="#background"]{display:none}
 h1{font-size:36px}
 .publication{grid-template-columns:1fr;gap:12px;margin-bottom:29px}
 .paper-image{max-width:100%;min-height:145px}
